@@ -1,2 +1,11 @@
 # learning_keycloak
-Notes about Keycloak
+
+Notes about Keycloak.
+
+Run a test docker container with:
+
+```sh
+docker run -p 127.0.0.1:8080:8080 -e KC_BOOTSTRAP_ADMIN_USERNAME=admin -e KC_BOOTSTRAP_ADMIN_PASSWORD=admin quay.io/keycloak/keycloak:26.6.1 start-dev
+```
+
+> Access the management UI at `localhost:8080` with `admin/admin` credentials.

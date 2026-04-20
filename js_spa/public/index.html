@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Keycloak test</title>
+
+    <script type="importmap">
+      {
+        "imports": {
+          "keycloak-js": "/vendor/keycloak.js"
+        }
+      }
+    </script>
+    <link rel="modulepreload" href="/vendor/keycloak.js">
+</head>
+<body>
+    <h1>Keycloak test app</h1>
+    <p>This is a Keycloak test application</p>
+
+    <p>The user is currently <span id="is-logged-in">not logged in</span></p>
+
+    <p><span id="name"></span></p>
+
+    <button id="logout">logout</button>
+
+    <script type="module" src="index.js"></script>
+</body>
+</html>

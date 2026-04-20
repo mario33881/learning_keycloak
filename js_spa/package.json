@@ -1,0 +1,17 @@
+{
+  "name": "js_spa",
+  "version": "1.0.0",
+  "description": "Keycloak test",
+  "license": "MIT",
+  "author": "",
+  "type": "module",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "express": "^5.2.1",
+    "keycloak-js": "^26.2.3"
+  }
+}

@@ -275,9 +275,73 @@ A client is an application which interacts with keycloak to authenticate a user.
 10. Specify the CORS web origins
 11. Click "save"
 
+== Roles
+
+Roles can be given to a user to determine the kinds of authorization permissions they have.
+
+There are two types of roles:
+
+- Realm roles: they apply to all clients/applications in the realm
+- Client roles: they apply to one client/application
+
+=== Realm Roles
+
+Realm roles are user authorization permissions valid at realm level.
+
+To create a realm role:
+
+1. Select in "Manage realms" the realm
+2. Select "Realm roles"
+3. Click "Create Role"
+4. Enter a name
+5. Click "Save"
+
+To assign a realm role to a user:
+
+1. Open the "Users" configuration of the current realm
+2. Select a user
+3. Go to the "Role mapping" section of the user
+4. Select "Assign role", "Realm roles"
+5. Tick the checkbox with the role to assign to the user
+5. Click "Assign"
+
+=== Client Roles
+
+Client roles are user authorization permissions valid at client/application level.
+
+To create a client role:
+
+1. Select in "Manage realms" the realm
+2. Select "Clients"
+3. Select the client which will contain the new role
+3. Go to the "Roles" section
+4. Click "Create role"
+5. Enter a name
+6. Click "Save"
+
+To assign a client role to a user:
+
+1. Open the "Users" configuration of the current realm
+2. Select a user
+3. Go to the "Role mapping" section of the user
+4. Select "Assign role", "Client roles"
+5. Tick the checkbox with the role to assign to the user
+5. Click "Assign"
+
 == Securing a SPA application
 
 To secure a Single Page Application:
 
 1. Create a client on keycloak
 2. Use the Keycloak JavaScript adapter (`keycloak-js` library) to interact with keycloak.
+
+#colorbox([You can read more at https://www.keycloak.org/securing-apps/javascript-adapter], title: "Note")
+
+== Securing a Node.Js application
+
+To secure a Node.js backend:
+
+1. Create a client on keycloak
+2. Use the NodeJS adapter (`keycloak-connect` library) to interact with keycloak.
+
+#colorbox([You can read more at https://www.keycloak.org/securing-apps/nodejs-adapter], title: "Note")

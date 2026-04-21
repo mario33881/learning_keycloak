@@ -1,0 +1,12 @@
+{
+  "realm": "myrealm",
+  "auth-server-url": "http://localhost:8080/",
+  "ssl-required": "external",
+  "resource": "js_node",
+  "credentials": {
+    "secret": "C8BxrUmQYqQjmbUKkJspDd64qG0H7nM1"
+  },
+  "confidential-port": 0,
+  "bearer-only": false,
+  "use-resource-role-mappings": true
+}
